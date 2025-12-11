@@ -1,0 +1,5 @@
+{
+  "name": "AI FitPlan",
+  "description": "Your personal AI-powered fitness coach. Generates scientifically backed workout routines and nutritional targets based on your unique profile.",
+  "requestFramePermissions": []
+}
